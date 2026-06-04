@@ -2,12 +2,10 @@
 // Add your video files to the "videos/" folder and update the "video" property below
 // Thumbnails go in "assets/" folder — update the "thumbnail" property
 const portfolioVideos = [
-    { id: 1, title: "Wedding Highlight", category: "highlights", tag: "Highlight", color: "#8b5cf6", video: "videos/video1.mp4", thumbnail: "" },
-    { id: 2, title: "Travel Reel", category: "reels", tag: "Reel", color: "#ec4899", video: "videos/video2.mp4", thumbnail: "" },
-    { id: 3, title: "Event Highlight", category: "highlights", tag: "Highlight", color: "#8b5cf6", video: "videos/video3.mp4", thumbnail: "" },
-    { id: 4, title: "Lifestyle Short", category: "shorts", tag: "Short", color: "#f59e0b", video: "videos/video4.mp4", thumbnail: "" },
-    { id: 5, title: "Brand Reel", category: "reels", tag: "Reel", color: "#ec4899", video: "videos/video5.mp4", thumbnail: "" },
-    { id: 6, title: "NUST", category: "reels", tag: "Reel", color: "#ec4899", video: "videos/Viddoii.mp4", thumbnail: "" },
+    { id: 1, title: "NUST", category: "reels", tag: "Reel", color: "#ec4899", video: "videos/Viddoii.mp4", thumbnail: "" },
+    { id: 2, title: "Video", category: "reels", tag: "Reel", color: "#ec4899", video: "videos/Videossss.mp4", thumbnail: "" },
+    { id: 3, title: "Instagram Highlight", category: "highlights", tag: "Highlight", color: "#8b5cf6", video: "videos/Instagram 7.MP4", thumbnail: "" },
+    { id: 4, title: "Instagram Highlight 2", category: "highlights", tag: "Highlight", color: "#8b5cf6", video: "videos/Instagram 8.MP4", thumbnail: "" },
 ];
 
 // Generate gradient thumbnails for demo (replace with real thumbnails)
